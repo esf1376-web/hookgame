@@ -1,7 +1,7 @@
 [_tb_system_call storage=system/_scene1.ks]
 
 [cm  ]
-[bg  storage="86561853-0620-4697-8b91-a5e4316a46a8.png"  time="5000"  ]
+[bg  storage="86561853-0620-4697-8b91-a5e4316a46a8.jpg"  time="5000"  ]
 [tb_show_message_window  ]
 #راوی
 پاییز سال ۱۳۶۸، شمال ایران.[p]
