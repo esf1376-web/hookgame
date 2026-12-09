@@ -1,2 +1,2 @@
-[preload  storage="./data/bgimage/Foggy_Forest_Crime_Scene.png"  ]
+[preload  storage="./data/bgimage/jadekenarerostafasl1.jpg"  ]
 [return] 
