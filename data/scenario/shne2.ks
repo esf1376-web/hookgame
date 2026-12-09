@@ -24,13 +24,21 @@
 امیدوارم این یکی زود تموم بشه. تهران کلی پرونده منتظرمونه.[p]
 #کارآگاه:
 پرونده‌ها هیچ‌وقت تموم نمی‌شن... فقط بعضی‌هاشون آدم رو ول نمی‌کنن.[p]
-(جیپ وارد جاده‌ای باریک و مه‌آلود می‌شود. از دور چراغ چند ماشین در میان درختان دیده می‌شود.)[p]
+(جیپ وارد جاده‌ای باریک و مه‌آلود می‌شود..)[p]
 #همکار جوان:
-فکر کنم رسیدیم.[p]
+پیشنهاد میدم از جاده جنگلی بریم اینجوری سریع تر میرسیم[p]
 #کارآگاه:
-سیگارت رو خاموش کن. رسیدیم به محل کار.[p]
+ولی تو تلفنی که از پلیس محلی گرفتم گفتن که از جاده اصلی بیاین[p]
 
 
 [tb_hide_message_window  ]
-[jump  storage="sahne_ghatl.ks"  target=""  ]
+[cm  ]
+[glink  color="black"  storage="shne2.ks"  size="20"  text="جاده&nbsp;جنگلی"  width="50"  height="50"  target="*jade_jangali"  x="150"  y="500"  ]
+[glink  color="black"  storage="shne2.ks"  size="20"  text="جاده&nbsp;اصلی"  width="50"  height="50"  target="*jade_asli"  x="700"  y="500"  ]
 [s  ]
+*jade_jangali
+
+[jump  storage="kolbe_jangali.ks"  target=""  ]
+*jade_asli
+
+[jump  storage="sahne_ghatl.ks"  target=""  ]
