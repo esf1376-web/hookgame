@@ -2,7 +2,7 @@
 ;global.config_version=3.14
 ;System.title=HOOK
 ;projectID=hook
-;ScreenRatio=fix
+;ScreenRatio=fit
 ;scWidth=960
 ;scHeight=640
 ;chSpeeds.fast=10

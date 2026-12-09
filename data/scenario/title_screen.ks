@@ -1,11 +1,11 @@
 [_tb_system_call storage=system/_title_screen.ks]
 
 [tb_hide_message_window  ]
-[bg  storage="mainmanu.jpg"  time="50"  ]
+[bg  storage="mainmanu.jpg"  time="0"  ]
 *title
 
-[glink  text="شروع"  x="480"  y="370"  target="*start"  size="30"  ]
-[glink  text="ادامه"  x="480"  y="470"  target="*load"  ]
+[glink  text="شروع"  x="405"  y="370"  target="*start"  size="30"  ]
+[glink  text="ادامه"  x="410"  y="470"  target="*load"  ]
 [s  ]
 *start
 
