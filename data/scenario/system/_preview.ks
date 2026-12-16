@@ -1,2 +1,2 @@
-[preload  storage="./data/bgimage/2_tayi_mshin.jpg"  ]
+[preload  storage="./data/bgimage/kone_pirzan.jpg"  ]
 [return] 

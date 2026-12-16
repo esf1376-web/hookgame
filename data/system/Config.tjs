@@ -3,8 +3,8 @@
 ;System.title=HOOK
 ;projectID=hook
 ;ScreenRatio=fix
-;scWidth=960
-;scHeight=640
+;scWidth=1280
+;scHeight=678
 ;chSpeeds.fast=10
 ;chSpeeds.normal=30
 ;chSpeeds.slow=50
@@ -59,8 +59,8 @@
 ;defaultFontSize=24
 ;defaultLineSpacing=6
 ;defaultPitch=0
-;userFace=ＭＳ Ｐ明朝
-;defaultChColor=0xffffff
+;userFace=Arial
+;defaultChColor=#D2D1C4
 ;defaultBold=false
 ;defaultRubySize=10
 ;defaultRubyOffset=-2
